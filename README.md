@@ -33,14 +33,17 @@ This repository has the free Android builds. Free, no ads, no account.
   Hero 2, NWOW ERV and ERVS3; and the 4-wheeled Hatasu Buggy. Each sets a top speed and a
   fitting engine sound. Listed top speeds vary, so you can adjust yours.
 - **Engines:** City Scooter, Two-Stroke Buzz, Underbone 4-Speed (like a classic tricycle),
-  V-Twin Cruiser, Inline-4 Sport and Turbine work everywhere.
-- **Car engines:** Boxer-4 Turbo, Twin-Rotor Rotary, Inline-6 Turbo, V8 Muscle, High-Rev
-  Inline-4 and Turbo Diesel are free to try in Garage mode. Riding with them is part of
-  *AyaRev Plus*, a planned paid tier that isn't available yet.
+  V-Twin Cruiser, Inline-4 Sport and Turbine.
+- **Rides:** each ride is summed up (distance, time, top and average speed, highest revs,
+  gear changes), without locations. Your last ride is shown in the *Rides* section.
 - **Advanced options:** a rev loudness cap that keeps hard revving from getting louder than
   you set without making idle quieter; quiet mode for night rides (softer, with no backfire
   pops and gentler gear changes); and a volume boost for speakers that are too quiet even at
   full phone volume.
+
+Car engines, sound effect controls, building your own engine, adding your own bikes, ride
+automation and ride totals are part of *AyaRev Plus*, a paid tier that isn't in these builds.
+They show as locked in the app.
 
 **Permissions:**
 - **Location** is used only in Ride mode, for GPS speed.
