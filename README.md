@@ -21,6 +21,12 @@ This repository has the free Android builds. Free, no ads, no account.
 
 ## Using it
 
+- **Four tabs:** *Ride* (the gauge, start and stop, throttle or sensor status, volume),
+  *Sound* (engines and loudness), *Bike* (bikes and top speed) and *Rides* (ride stats).
+  Settings are under the gear icon.
+- **Appearance:** pick a color palette (Lilac, Rose, Ocean, Mint or Amber) or your
+  wallpaper's colors on Android 12 and newer; light, dark or as the system is set; and
+  *Reduce animations* for slower phones.
 - **Garage mode:** rev the engine with an on-screen throttle and brake. No bike needed, so
   it's a good way to try every engine.
 - **Ride mode:** mount the phone firmly on the bike and ride. For the first minute, speed up
